@@ -4,7 +4,7 @@ const App = () => {
   return (
     <div>
       <header>
-        <div className="md:container md:mx-auto container">
+        <div className="container">
           <nav className="nav">
             <div className="name-halal">
               <a>
@@ -30,7 +30,7 @@ const App = () => {
                 </a>
               </li>
               <li>
-                <a href="registr.html" target="_blank" rel="noreferrer">
+                <a href="/register.html" target="_blank" rel="noreferrer">
                   Войти
                 </a>
               </li>

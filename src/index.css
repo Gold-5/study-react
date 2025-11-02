@@ -15,3 +15,265 @@ code {
 }
 
 /*# sourceMappingURL=index.css.map */
+
+body {
+  margin: 0;
+  font-family: system-ui;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #e7f6ff;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+*,
+*:before,
+*:after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+:focus,
+:active {
+  outline: none;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+nav,
+footer,
+header,
+aside {
+  display: block;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-size: 100%;
+  line-height: 1;
+  font-size: 14px;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+input,
+button,
+textarea {
+  font-family: inherit;
+}
+
+input::-ms-clear {
+  display: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+a,
+a:visited {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+ul li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: 400;
+}
+
+.container {
+  width: 1170px;
+}
+
+* {
+  margin: 0 auto;
+  color: #151515;
+}
+
+header {
+  background: #969494;
+  height: 900px;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+}
+
+.nav ul {
+  margin-left: 430px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 47px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  margin-left: 275px;
+}
+
+h1,
+h2 {
+  font-size: 58px;
+}
+
+li {
+  margin-right: 50px;
+}
+
+.name-halal {
+  display: flex;
+  align-items: center;
+}
+
+.name-halal {
+  margin-left: 0px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.nav li a {
+  font-size: 23px;
+}
+
+.name {
+  font-size: 40px;
+  margin-left: 14px;
+}
+
+h1 h2 h3 h4 h5 h6 {
+  margin: 0px;
+  padding: 0px;
+  text-transform: uppercase;
+}
+
+.halal-logo {
+  width: 75px;
+  height: 75px;
+}
+
+.welcom {
+  display: block;
+  margin-top: 195px;
+  margin-left: 0px;
+}
+
+.wel {
+  width: 500px;
+}
+
+.btn {
+  display: block;
+  background: #060404;
+  color: #299a36;
+  font-size: 30px;
+  border: 1px solid black;
+  width: 365px;
+  height: 90px;
+  text-align: center;
+  transition: all 0.5s ease;
+  letter-spacing: 0.1em;
+  padding-top: 29px;
+  margin-top: 79px;
+  margin-left: 0px;
+}
+
+.btn:hover {
+  background-color: #299a36;
+  color: #000000;
+}
+
+main {
+  display: flex;
+}
+
+.namerest {
+  width: 400px;
+  margin-left: 100px;
+  margin-top: 70px;
+}
+
+.o {
+  display: flex;
+}
+
+.footer {
+  background-color: #4c5866;
+  height: 70px;
+  width: auto;
+}
+
+.top {
+  display: flex;
+  padding-top: 30px;
+}
+
+.nav1 {
+  margin-left: -50px;
+}
+
+.sa {
+  font-size: 18px;
+}
+
+.inst {
+  margin-left: 470px;
+}
+
+.nav1 {
+  animation: saa ease infinite;
+}
+
+@keyframes saa {
+  0% {
+    margin-left: 0;
+  }
+
+  100% {
+    margin-right: 100px;
+  }
+}
