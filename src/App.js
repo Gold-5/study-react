@@ -4,7 +4,7 @@ const App = () => {
   return (
     <div>
       <header>
-        <div className="container">
+        <div className="md:container md:mx-auto container">
           <nav className="nav">
             <div className="name-halal">
               <a>
@@ -15,7 +15,7 @@ const App = () => {
                 />
               </a>
               <a href="web.html">
-                <p className="name">SAIDOFF</p>
+                <p className="name ">SAIDOFF</p>
               </a>
             </div>
             <ul>
